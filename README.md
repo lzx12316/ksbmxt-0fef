@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 考试报名系统**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/16.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/16.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -256,36 +255,36 @@
 <h2>六、功能模块截图</h2>
 <h3>前台用户端</h3>
 <h4>前台-教师列表</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="前台-教师列表"></a></p>
+<p><img src="images/01.jpg" alt="前台-教师列表"></p>
 <h4>前台-考试报名列表</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="前台-考试报名列表"></a></p>
+<p><img src="images/02.jpg" alt="前台-考试报名列表"></p>
 <h4>前台-考试成绩列表</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="前台-考试成绩列表"></a></p>
+<p><img src="images/03.jpg" alt="前台-考试成绩列表"></p>
 <h4>前台-考试信息列表</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="前台-考试信息列表"></a></p>
+<p><img src="images/04.jpg" alt="前台-考试信息列表"></p>
 <h4>前台-准考证列表</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="前台-准考证列表"></a></p>
+<p><img src="images/05.jpg" alt="前台-准考证列表"></p>
 <h4>前台-个人中心</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="前台-个人中心"></a></p>
+<p><img src="images/06.jpg" alt="前台-个人中心"></p>
 <h4>前台-公告列表</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="前台-公告列表"></a></p>
+<p><img src="images/07.jpg" alt="前台-公告列表"></p>
 <h3>后台管理端</h3>
 <h4>后台-登录页</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="后台-登录页"></a></p>
+<p><img src="images/08.jpg" alt="后台-登录页"></p>
 <h4>后台-系统简介</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="后台-系统简介"></a></p>
+<p><img src="images/09.jpg" alt="后台-系统简介"></p>
 <h4>后台-关于我们</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="后台-关于我们"></a></p>
+<p><img src="images/10.jpg" alt="后台-关于我们"></p>
 <h4>后台-教师</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="后台-教师"></a></p>
+<p><img src="images/11.jpg" alt="后台-教师"></p>
 <h4>后台-考试报名</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="后台-考试报名"></a></p>
+<p><img src="images/12.jpg" alt="后台-考试报名"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="后台首页"></a></p>
+<p><img src="images/13.jpg" alt="后台首页"></p>
 <h4>后台-新闻资讯</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="后台-新闻资讯"></a></p>
+<p><img src="images/14.jpg" alt="后台-新闻资讯"></p>
 <h4>后台-学生</h4>
-<p><a href="https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="后台-学生"></a></p>
+<p><img src="images/15.jpg" alt="后台-学生"></p>
 
 ---
 
@@ -294,9 +293,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 考试报名系统 |
-| 运行截图 | 本文 15 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github](https://geekcode.top/archives/%E8%80%83%E8%AF%95%E6%8A%A5%E5%90%8D%E7%B3%BB%E7%BB%9F?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 15 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
